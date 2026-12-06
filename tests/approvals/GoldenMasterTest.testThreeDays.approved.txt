@@ -30,7 +30,7 @@ Backstage passes to a TAFKAL80ETC concert, 9, 22
 Backstage passes to a TAFKAL80ETC concert, 4, 23
 Backstage passes to a TAFKAL80ETC concert, -1, 0
 Backstage passes to a TAFKAL80ETC concert, 4, 50
-Conjured Mana Cake, 2, 5
+Conjured Mana Cake, 2, 4
 
 -------- day 2 --------
 name, sellIn, quality
@@ -47,7 +47,7 @@ Backstage passes to a TAFKAL80ETC concert, 8, 24
 Backstage passes to a TAFKAL80ETC concert, 3, 26
 Backstage passes to a TAFKAL80ETC concert, -2, 0
 Backstage passes to a TAFKAL80ETC concert, 3, 50
-Conjured Mana Cake, 1, 4
+Conjured Mana Cake, 1, 2
 
 -------- day 3 --------
 name, sellIn, quality
@@ -64,4 +64,4 @@ Backstage passes to a TAFKAL80ETC concert, 7, 26
 Backstage passes to a TAFKAL80ETC concert, 2, 29
 Backstage passes to a TAFKAL80ETC concert, -3, 0
 Backstage passes to a TAFKAL80ETC concert, 2, 50
-Conjured Mana Cake, 0, 3
+Conjured Mana Cake, 0, 0
